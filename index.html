@@ -1,0 +1,73 @@
+<!-- ... existing code ... -->
+        <!-- CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/message/7M5KQVHYWU37L1" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-gold/60 text-gold-light text-sm font-medium hover:bg-gold hover:text-obsidian transition-all duration-300">
+            Book on WhatsApp
+          </a>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl border border-gold/25 text-ivory hover:border-gold/60 transition-colors">
+<!-- ... existing code ... -->
+        <a href="#contact" class="mobile-nav-link text-ivory hover:text-gold-light py-1">Contact</a>
+        <a href="https://wa.me/message/7M5KQVHYWU37L1" target="_blank" rel="noopener noreferrer" class="mobile-nav-link mt-2 inline-flex justify-center items-center px-5 py-3 rounded-xl bg-gold text-obsidian font-semibold">
+          Book on WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+<!-- ... existing code ... -->
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+              </a>
+              <a href="https://wa.me/message/7M5KQVHYWU37L1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl border border-gold/40 bg-charcoal/70 text-ivory font-medium text-sm tracking-wide hover:border-gold hover:text-gold-light transition-all">
+                Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+<!-- ... existing code ... -->
+              <!-- Phone / WhatsApp Card -->
+              <div class="studio-card rounded-2xl p-4 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-[11px] uppercase tracking-[0.18em] text-gold font-semibold">Phone &amp; WhatsApp</div>
+                  <a href="tel:+2349078787245" class="text-sm sm:text-base text-ivory hover:text-gold-light transition-colors block mt-0.5">
+                    09078787245
+                  </a>
+                </div>
+                <a href="https://wa.me/message/7M5KQVHYWU37L1" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3.5 py-2 rounded-xl bg-emerald-500/15 border border-emerald-400/40 text-xs font-medium text-emerald-300 hover:bg-emerald-500 hover:text-obsidian transition-colors">
+                  Chat on WhatsApp
+                </a>
+              </div>
+<!-- ... existing code ... -->
+  <!-- Floating WhatsApp Quick-Action Button -->
+  <a
+    href="https://wa.me/message/7M5KQVHYWU37L1"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp with DY Graphics"
+    class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-charcoal/95 backdrop-blur-md border border-gold/55 text-ivory text-xs sm:text-sm font-medium shadow-2xl hover:bg-gold hover:text-obsidian hover:border-gold-light transition-all duration-300 group"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 group-hover:bg-obsidian animate-pulse"></span>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Custom Toast Notification (No alert() used) -->
+  <div id="toastNotification" class="fixed bottom-20 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 px-5 py-3.5 rounded-xl bg-charcoal border border-gold/50 text-sm text-ivory shadow-2xl flex items-center gap-3">
+<!-- ... existing code ... -->
+    document.getElementById('sendWhatsappBtn').addEventListener('click', () => {
+      const data = getInquiryPayload();
+      if (!data) return;
+      const summary = `Hello DY Graphics! Name: ${data.name} | Project: ${data.type} | Brief: ${data.brief}`;
+      const tempInput = document.createElement('textarea');
+      tempInput.value = summary;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {}
+      document.body.removeChild(tempInput);
+
+      window.open('https://wa.me/message/7M5KQVHYWU37L1', '_blank', 'noopener,noreferrer');
+      showToast('Opening WhatsApp — your brief was also copied to paste!');
+    });
+<!-- ... existing code ... -->
